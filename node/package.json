@@ -1,0 +1,6 @@
+{
+  "name": "predicted-race-bot",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" }
+}
